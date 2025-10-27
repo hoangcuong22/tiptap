@@ -1,0 +1,1409 @@
+[
+  {
+    "hash": "ca9a99edab858a5606e4c768205b102d2462d8f4",
+    "date": "Fri Jul 25 22:10:20 2025 +0700",
+    "message": "chore: release v0.3.14",
+    "refs": "HEAD -> main, tag: v0.3.14, origin/main",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.14"
+  },
+  {
+    "hash": "ea9863a8a6e99dd8d3034c5ea5641f29593eb877",
+    "date": "Fri Jul 25 17:40:15 2025 +0300",
+    "message": "docs(export-pdf): add usage instructions for ExportPdfOptions",
+    "refs": "",
+    "author_name": "HamzaA598",
+    "author_email": "hamzaemad598@gmail.com",
+    "functions": [
+      "index.md"
+    ]
+  },
+  {
+    "hash": "53b799cf13a768c44b7b3abae1a1f01c8ebdec8f",
+    "date": "Fri Jul 25 17:28:22 2025 +0300",
+    "message": "feat(export-pdf): allow customization via ExportPdfOptions",
+    "refs": "",
+    "author_name": "HamzaA598",
+    "author_email": "hamzaemad598@gmail.com",
+    "functions": [
+      "ExportPdf"
+    ]
+  },
+  {
+    "hash": "d19cf27952468696504dc58251a0de02c272eefb",
+    "date": "Fri Jul 25 17:15:15 2025 +0700",
+    "message": "chore: release v0.3.13",
+    "refs": "tag: v0.3.13",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.13"
+  },
+  {
+    "hash": "b6f7e9ed128a04dbdadf7656d60d8e83ca9e3202",
+    "date": "Fri Jul 25 17:55:11 2025 +0800",
+    "message": "fix(link): resolve issues with HTMLAttributes and bubble popup update - Fixed the problem that the HTMLAttributes configuration of the link component does not take effect. - Fixed the problem that when changing the link bubble pop-up window display, switching to other links, the bubble pop-up window data is not updated.",
+    "refs": "",
+    "author_name": "Found",
+    "author_email": "lin752612@sina.com",
+    "functions": [
+      "Link",
+      "LinkEditBlock"
+    ]
+  },
+  {
+    "hash": "4e0cbe33d52314c9b9d873fdb77be977e649be39",
+    "date": "Mon Jul 14 22:40:08 2025 +0700",
+    "message": "chore: release v0.3.12",
+    "refs": "tag: v0.3.12",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.12"
+  },
+  {
+    "hash": "38298dbb32c2c9b70941ddeb7451cf5de0fe9120",
+    "date": "Fri Jun 27 23:25:38 2025 +0700",
+    "message": "chore: release v0.3.11",
+    "refs": "tag: v0.3.11",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.11"
+  },
+  {
+    "hash": "0f1cc4f567f232206f854783176811111c6a2e30",
+    "date": "Fri Jun 27 16:52:15 2025 +0700",
+    "message": "fix: fix bug not fill the text link when edit link",
+    "refs": "",
+    "author_name": "Loan Nguyen",
+    "author_email": "loancv12@gmail.com",
+    "functions": [
+      "Link"
+    ]
+  },
+  {
+    "hash": "f29718fff6fdfc308558b599042dc3a6124fb553",
+    "date": "Fri Jun 27 15:17:15 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "5c545d8618a26eb4f0601ad87418f29ea37eb6f0",
+    "date": "Fri Jun 27 15:14:39 2025 +0700",
+    "message": "chore: release v0.3.10",
+    "refs": "tag: v0.3.10",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.10"
+  },
+  {
+    "hash": "28a03f8d3fa2657077d37dcb55a8c18a0c85ca38",
+    "date": "Fri Jun 27 15:13:15 2025 +0700",
+    "message": "chore: release v0.3.9",
+    "refs": "tag: v0.3.9",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.9"
+  },
+  {
+    "hash": "f7cdef4228c33a98c1def40eab2ce28f5e39f660",
+    "date": "Fri Jun 27 15:11:26 2025 +0700",
+    "message": "fix: excalidraw",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "NodeViewExcalidraw"
+    ]
+  },
+  {
+    "hash": "9aaacfcc918850074473de1e9f1836bd247e6c73",
+    "date": "Fri Jun 27 10:50:04 2025 +0300",
+    "message": "fix: Excalidraw has a wrong mouse cursor offset, fix emitting 'resize' with a bit of delay",
+    "refs": "",
+    "author_name": "markok",
+    "author_email": "marko.kanala@meliora.fi",
+    "functions": [
+      "ExcalidrawActiveButton"
+    ]
+  },
+  {
+    "hash": "f40f9d15e92422162a79fa55a34a5168966c956a",
+    "date": "Fri Jun 27 06:53:56 2025 +0700",
+    "message": "chore: release v0.3.8",
+    "refs": "tag: v0.3.8",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.8"
+  },
+  {
+    "hash": "2b3083c8463c33d65ab86b064a089811b5c0165d",
+    "date": "Thu Jun 26 17:29:01 2025 +0300",
+    "message": "fix: In ExcalidrawActiveButton, only respond to the OPEN_EXCALIDRAW_SETTING_MODAL event from the correct editor",
+    "refs": "",
+    "author_name": "markok",
+    "author_email": "marko.kanala@meliora.fi",
+    "functions": [
+      "ExcalidrawActiveButton"
+    ]
+  },
+  {
+    "hash": "85d00b7b2b1ae4da80fbee896370dbcd3d71db51",
+    "date": "Thu Jun 26 18:21:56 2025 +0700",
+    "message": "chore: release v0.3.7",
+    "refs": "tag: v0.3.7",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.7"
+  },
+  {
+    "hash": "d0f9def0d45c439eec6f7e65b1879b2dc74f71e4",
+    "date": "Wed Jun 25 22:54:10 2025 +0700",
+    "message": "chore: release v0.3.6",
+    "refs": "tag: v0.3.6",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.6"
+  },
+  {
+    "hash": "682843d3d8a6e4eb550c027f7ae6db6bf3720eb8",
+    "date": "Wed Jun 25 15:52:16 2025 +0700",
+    "message": "fix: run lint",
+    "refs": "",
+    "author_name": "Loan Nguyen",
+    "author_email": "loancv12@gmail.com",
+    "functions": [
+      "LinkEditBlock"
+    ]
+  },
+  {
+    "hash": "c1ff0b377f00a117b002fd1b5bec9964cbf94a05",
+    "date": "Wed Jun 25 15:44:18 2025 +0700",
+    "message": "fix: add the type is button",
+    "refs": "",
+    "author_name": "Loan Nguyen",
+    "author_email": "loancv12@gmail.com",
+    "functions": [
+      "LinkEditBlock"
+    ]
+  },
+  {
+    "hash": "ae751c2b2925d9e4e2028e92dddc7964617f3338",
+    "date": "Wed Jun 25 15:39:02 2025 +0700",
+    "message": "fix: fix bug reload the page when click the apply button in Link ext",
+    "refs": "",
+    "author_name": "Loan Nguyen",
+    "author_email": "loancv12@gmail.com",
+    "functions": [
+      "LinkEditBlock"
+    ]
+  },
+  {
+    "hash": "119aa7a7b464cd1ac8f6043fa3aa2febc8d45397",
+    "date": "Thu Jun 19 09:03:27 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "9b2c85b714b600c2df1a4db7a18e152e26b32cb4",
+    "date": "Thu Jun 19 07:11:28 2025 +0700",
+    "message": "chore: release v0.3.5",
+    "refs": "tag: v0.3.5",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.5"
+  },
+  {
+    "hash": "108811f5f738995d40fa2dcdb147e2f961f6fa5d",
+    "date": "Thu Jun 19 00:53:22 2025 +0300",
+    "message": "fixed vimeo video links embedding + youtube shorts",
+    "refs": "",
+    "author_name": "vk",
+    "author_email": "morcano91@gmail.com",
+    "functions": [
+      "Video"
+    ]
+  },
+  {
+    "hash": "57d8fdd6e64326d8d0082183c1803bda4904f405",
+    "date": "Wed Jun 4 17:12:59 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "1ba77bd6302cda318dc63141bd27668ea0bd5153",
+    "date": "Wed May 28 22:33:34 2025 +0530",
+    "message": "fix: linting errors",
+    "refs": "",
+    "author_name": "Zeeshan Ahmad",
+    "author_email": "zeeshan",
+    "functions": [
+      "Table",
+      "TableCell",
+      "TableRow"
+    ]
+  },
+  {
+    "hash": "3ad2718adeb3542fb973909b961cae5ba1d66203",
+    "date": "Wed May 28 22:20:13 2025 +0530",
+    "message": "feat: add table, row, and cell borders for improved layout clarit",
+    "refs": "",
+    "author_name": "Zeeshan Ahmad",
+    "author_email": "zeeshan",
+    "functions": [
+      "Table",
+      "TableCell",
+      "TableRow"
+    ]
+  },
+  {
+    "hash": "a7323a4144841d6569a6eebb5ec04c62d592d63e",
+    "date": "Wed May 28 10:00:59 2025 +0530",
+    "message": "feat(video): add alignment options for video elements",
+    "refs": "",
+    "author_name": "Zeeshan Ahmad",
+    "author_email": "zeeshan.ahmad@hdworks.in",
+    "functions": [
+      "Video"
+    ]
+  },
+  {
+    "hash": "723c098f3f9dcca648d986be69082402f7fa5623",
+    "date": "Sun May 25 11:23:00 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "930988280ec3051b9bde2c1bba1730a9c1e54b7a",
+    "date": "Sun May 25 11:18:34 2025 +0700",
+    "message": "chore: release v0.3.4",
+    "refs": "tag: v0.3.4",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.4"
+  },
+  {
+    "hash": "f972ed44919086e790deb41497dfab5e15beed2a",
+    "date": "Sun May 25 10:23:34 2025 +0800",
+    "message": "fix: the tooltip of TableOfContent",
+    "refs": "",
+    "author_name": "ludejun",
+    "author_email": "ludejun@live.cn",
+    "functions": [
+      "TableOfContent"
+    ]
+  },
+  {
+    "hash": "70aa7eb355c6353199d6682a4ba52eb2e9731d7c",
+    "date": "Thu May 22 11:54:37 2025 +0300",
+    "message": "feature: code view extension",
+    "refs": "",
+    "author_name": "vk",
+    "author_email": "vladimir@voma.ai",
+    "functions": [
+      "extensions.json",
+      "CodeView",
+      "index"
+    ]
+  },
+  {
+    "hash": "f57ef3188e17024cbe13f70a8390d5ee8a5b7ddd",
+    "date": "Tue May 13 18:56:38 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json",
+      "LinkEditBlock",
+      "ActiveVideoButton"
+    ]
+  },
+  {
+    "hash": "a54225ebd6729e0c973a6ec92db30b06dc9aa788",
+    "date": "Tue May 13 18:51:57 2025 +0700",
+    "message": "chore: release v0.3.3",
+    "refs": "tag: v0.3.3",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.3"
+  },
+  {
+    "hash": "2cc0bb3ba072b285bb115c952de5aacb42ec6d02",
+    "date": "Tue May 13 13:04:31 2025 +0300",
+    "message": "fix(active video button): added videoProviders prop + validation",
+    "refs": "",
+    "author_name": "vk",
+    "author_email": "vladimir@voma.ai",
+    "functions": [
+      "Video",
+      "ActiveVideoButton"
+    ]
+  },
+  {
+    "hash": "8ce0a507b4fe3dde77df6f7e3ea879e34beb3622",
+    "date": "Mon May 12 16:52:06 2025 +0300",
+    "message": "fix(active video button): removed redundant validation for video url",
+    "refs": "",
+    "author_name": "vk",
+    "author_email": "vladimir@voma.ai",
+    "functions": [
+      "ActiveVideoButton"
+    ]
+  },
+  {
+    "hash": "f9c9898c1aa6be2dc976ecca5795ab0298f25699",
+    "date": "Thu May 1 18:42:56 2025 +0700",
+    "message": "chore: release v0.3.2",
+    "refs": "tag: v0.3.2",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.2"
+  },
+  {
+    "hash": "a9c13ac156261e97d8850516340814426ed60adc",
+    "date": "Fri Apr 25 08:00:08 2025 +0700",
+    "message": "chore: release v0.3.1",
+    "refs": "tag: v0.3.1",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.1"
+  },
+  {
+    "hash": "c0199a75c4b5b5f0282e2c78aebc7fb12d996f8f",
+    "date": "Fri Apr 25 07:57:12 2025 +0700",
+    "message": "fix: format url iframe",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "IframeNodeView",
+      "embed"
+    ]
+  },
+  {
+    "hash": "6c0d9e7190a5fc83359909e9e6348f6d05b809b8",
+    "date": "Sat Apr 19 17:02:49 2025 +0700",
+    "message": "chore: release v0.3.0",
+    "refs": "tag: v0.3.0",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.3.0"
+  },
+  {
+    "hash": "d5f31e72b5da97fe97f54bdf06c3d478bc463a59",
+    "date": "Tue Apr 15 16:08:06 2025 +0700",
+    "message": "chore: release v0.2.29",
+    "refs": "tag: v0.2.29",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.29"
+  },
+  {
+    "hash": "f7af93f6e5fc3199e211a49c594769539f36e72b",
+    "date": "Tue Apr 15 15:58:10 2025 +0700",
+    "message": "chore: release v0.2.28",
+    "refs": "tag: v0.2.28",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.28"
+  },
+  {
+    "hash": "71b141e072abaf08d4e8d0fa1245e1e6272866c8",
+    "date": "Mon Apr 14 07:21:34 2025 +0700",
+    "message": "chore: release v0.2.27",
+    "refs": "tag: v0.2.27",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.27"
+  },
+  {
+    "hash": "e96fbd02104e4312ab861cdd21eb8c582a22a07e",
+    "date": "Mon Apr 14 06:55:19 2025 +0700",
+    "message": "chore: release v0.2.26",
+    "refs": "tag: v0.2.26",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.26"
+  },
+  {
+    "hash": "49a49bed652331e8991a5c0464fb4468490fd002",
+    "date": "Mon Apr 14 00:38:46 2025 +0700",
+    "message": "chore: release v0.2.25",
+    "refs": "tag: v0.2.25",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.25"
+  },
+  {
+    "hash": "5e88c9a53d38fa5ad05c3cc784b6cc5692d94ce5",
+    "date": "Mon Apr 14 00:31:58 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md"
+    ]
+  },
+  {
+    "hash": "163beb11c797ae95ff30b370b09846210841f253",
+    "date": "Mon Apr 14 00:19:23 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "9f28d9f2a52d6ca4e24952fda76aed49652f0d9b",
+    "date": "Mon Apr 14 00:14:03 2025 +0700",
+    "message": "chore: release v0.2.24",
+    "refs": "tag: v0.2.24",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.24"
+  },
+  {
+    "hash": "c706d9426f7072bff6327af126aaba5093fc6805",
+    "date": "Mon Apr 14 00:01:51 2025 +0700",
+    "message": "chore: release v0.2.23",
+    "refs": "tag: v0.2.23",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.23"
+  },
+  {
+    "hash": "e7b4c61b07f18903a5b016454fbf1ec15e837fe1",
+    "date": "Sun Apr 13 20:15:39 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "9d6e61e6705195b4a20418d121aeb60c2069aa6a",
+    "date": "Sun Apr 13 20:11:15 2025 +0700",
+    "message": "chore: release v0.2.22",
+    "refs": "tag: v0.2.22",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.22"
+  },
+  {
+    "hash": "253934b3cd77700a6ddb64bef521905b8716276f",
+    "date": "Sun Apr 13 16:19:50 2025 +0700",
+    "message": "chore: release v0.2.21",
+    "refs": "tag: v0.2.21",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.21"
+  },
+  {
+    "hash": "a4ea2070307c0bc470bc0a8a3685b7df909262ab",
+    "date": "Sun Apr 13 17:02:17 2025 +0800",
+    "message": "feat: SlashCommand support renderGroupItem",
+    "refs": "",
+    "author_name": "lilyzhou",
+    "author_email": "lj_zhou@outlook.com",
+    "functions": [
+      "SlashCommand",
+      "groups"
+    ]
+  },
+  {
+    "hash": "7ccf62c645aa840f62862d851dad10fdfbf28d4a",
+    "date": "Sat Apr 5 16:57:41 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "1bd7bce83d4f44aed8cba8c337117819f97b82da",
+    "date": "Sat Apr 5 16:53:14 2025 +0700",
+    "message": "chore: release v0.2.20",
+    "refs": "tag: v0.2.20",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.20"
+  },
+  {
+    "hash": "7e2ad9ac553f8301aa37e2c9a219b7f14a84a5c4",
+    "date": "Thu Apr 3 22:37:27 2025 +0700",
+    "message": "chore: release v0.2.19",
+    "refs": "tag: v0.2.19",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.19"
+  },
+  {
+    "hash": "92580b7c6a5b61e737533c037bee64a334f3883e",
+    "date": "Thu Apr 3 22:28:31 2025 +0700",
+    "message": "chore: release v0.2.18",
+    "refs": "tag: v0.2.18",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.18"
+  },
+  {
+    "hash": "028151df704aec1b92c0f746fde0fb650adfbbbd",
+    "date": "Thu Apr 3 22:17:46 2025 +0700",
+    "message": "chore: release v0.2.17",
+    "refs": "tag: v0.2.17",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.17"
+  },
+  {
+    "hash": "eaf1fbc67d4535fd9aae0663307aa48fe96e7522",
+    "date": "Thu Apr 3 20:23:06 2025 +0700",
+    "message": "chore: release v0.2.16",
+    "refs": "tag: v0.2.16",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.16"
+  },
+  {
+    "hash": "6b857f4f770c04606266a08ec059bd7e84f163e0",
+    "date": "Thu Apr 3 17:30:15 2025 +0700",
+    "message": "chore: release v0.2.15",
+    "refs": "tag: v0.2.15",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.15"
+  },
+  {
+    "hash": "7b0926992b6f3408582c49890dc38fa245a52785",
+    "date": "Thu Apr 3 16:52:53 2025 +0700",
+    "message": "chore: release v0.2.14",
+    "refs": "tag: v0.2.14",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.14"
+  },
+  {
+    "hash": "1fcb66ee5f81eab84b48455fa6ec160c68ba79c9",
+    "date": "Thu Apr 3 13:42:47 2025 +0700",
+    "message": "chore: release v0.2.13",
+    "refs": "tag: v0.2.13",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.13"
+  },
+  {
+    "hash": "a166902063d607129d4a50d98a72b75b2e81bbab",
+    "date": "Wed Mar 26 22:23:27 2025 +0700",
+    "message": "chore: release v0.2.12",
+    "refs": "tag: v0.2.12",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.12"
+  },
+  {
+    "hash": "b67f3aa9ad89edf8016c0e5e5de91ddfb0039e45",
+    "date": "Wed Mar 26 21:38:26 2025 +0700",
+    "message": "chore: release v0.2.11",
+    "refs": "tag: v0.2.11",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.11"
+  },
+  {
+    "hash": "48ac7f86322589e9be6331b689b106b6ade2884d",
+    "date": "Wed Mar 26 08:03:29 2025 +0700",
+    "message": "chore: release v0.2.10",
+    "refs": "tag: v0.2.10",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.10"
+  },
+  {
+    "hash": "f0bb38086cde7cd0ebeeb3d4cbc0c8ca9d22619d",
+    "date": "Sat Mar 22 19:00:11 2025 +0700",
+    "message": "chore: release v0.2.9",
+    "refs": "tag: v0.2.9",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.9"
+  },
+  {
+    "hash": "21c853fc9de2e9c89d0c3fa63bda28c2c35621da",
+    "date": "Sat Mar 22 17:56:32 2025 +0700",
+    "message": "chore: release v0.2.8",
+    "refs": "tag: v0.2.8",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.8"
+  },
+  {
+    "hash": "82f2bd36d8880fc39abce30b890ab32a53990703",
+    "date": "Sat Mar 22 11:44:38 2025 +0700",
+    "message": "chore: release v0.2.7",
+    "refs": "tag: v0.2.7",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.7"
+  },
+  {
+    "hash": "b5733e03e50eaf379f93ba4cd36ab0968987d5ad",
+    "date": "Fri Mar 21 19:55:03 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md"
+    ]
+  },
+  {
+    "hash": "5b46ae4c7115027997a9450cf684df92b7817217",
+    "date": "Fri Mar 21 19:48:36 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "a870e5e09f9623db3f5a88aa6fee0832edd932ca",
+    "date": "Fri Mar 21 19:45:28 2025 +0700",
+    "message": "chore: release v0.2.6",
+    "refs": "tag: v0.2.6",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.6"
+  },
+  {
+    "hash": "a402527272390c27e6877764df6805aa19e2fb87",
+    "date": "Fri Mar 21 19:44:05 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md"
+    ]
+  },
+  {
+    "hash": "b491442310f4e7a835a2b5fbc75249e477922362",
+    "date": "Fri Mar 21 19:40:51 2025 +0700",
+    "message": "feat: extention draw",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md",
+      "Drawer",
+      "DrawerActiveButton",
+      "EditDrawerBlock",
+      "NodeViewDrawer",
+      "index",
+      "ActionImageButton",
+      "Mermaid",
+      "NodeViewMermaid"
+    ]
+  },
+  {
+    "hash": "d2a74aba573f3e58dd19d0ec091c1cc4d61e3c18",
+    "date": "Mon Mar 17 22:10:39 2025 -0400",
+    "message": "fix(docx-export): set table width to 100% to prevent shrinking",
+    "refs": "",
+    "author_name": "deepanshut041",
+    "author_email": "deepanshut041@gmail.com",
+    "functions": [
+      "ExportWord"
+    ]
+  },
+  {
+    "hash": "9f16a7cef10227dd01d600da5043b68b464e4f81",
+    "date": "Mon Mar 10 20:21:27 2025 +0700",
+    "message": "chore: release v0.2.5",
+    "refs": "tag: v0.2.5",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.5"
+  },
+  {
+    "hash": "7507afd8539d66f380effab682efa5483270b41a",
+    "date": "Mon Mar 10 20:20:34 2025 +0700",
+    "message": "fix: next 15",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "FileIcon",
+      "FileIconString",
+      "ImageView",
+      "ImageGifView",
+      "NodeViewMermaid"
+    ]
+  },
+  {
+    "hash": "968d3e05d2217892f35667a7772cb01b3eede982",
+    "date": "Mon Mar 10 13:07:09 2025 +0700",
+    "message": "chore: release v0.2.2",
+    "refs": "tag: v0.2.2",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.2"
+  },
+  {
+    "hash": "779ff2bddd4531f0647c3ad392791f7851a59c5b",
+    "date": "Mon Mar 10 12:31:03 2025 +0700",
+    "message": "chore: release v0.2.1",
+    "refs": "tag: v0.2.1",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.1"
+  },
+  {
+    "hash": "6f357450e48c4b88d7be8ddd05bf9f441500f8b5",
+    "date": "Mon Mar 10 12:22:44 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "fb6074907bf871bbc79377e8574cd22818aa01b1",
+    "date": "Mon Mar 10 12:00:14 2025 +0700",
+    "message": "chore: release v0.2.0",
+    "refs": "tag: v0.2.0",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.2.0"
+  },
+  {
+    "hash": "198590d6e0f71a46c24c3ba0fc39e47e9b21c022",
+    "date": "Thu Mar 6 22:35:21 2025 +0700",
+    "message": "chore: release v0.1.16",
+    "refs": "tag: v0.1.16",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.16"
+  },
+  {
+    "hash": "d4edc2d7e6bb19ac64d8aa0230cd33ef7e2e3831",
+    "date": "Mon Feb 17 22:51:56 2025 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "9bd2d8ac7c8ad0d9197be2e263e5933f5bdea0fa",
+    "date": "Mon Feb 17 22:43:39 2025 +0700",
+    "message": "chore: release v0.1.15",
+    "refs": "tag: v0.1.15",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.15"
+  },
+  {
+    "hash": "7f7340085a8c7bafe7445d844be01878836de5d2",
+    "date": "Sat Jan 11 22:24:58 2025 +0700",
+    "message": "chore: release v0.1.14",
+    "refs": "tag: v0.1.14",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.14"
+  },
+  {
+    "hash": "761ac3675c043673ed8ff933b61f0e80e65ede4b",
+    "date": "Thu Jan 9 22:15:17 2025 +0800",
+    "message": "fix: import Word file by mammoth",
+    "refs": "",
+    "author_name": "Condor Hero",
+    "author_email": "love2xinwei@gmail.com",
+    "functions": [
+      "index.md",
+      "ImportWord",
+      "ImportWordButton"
+    ]
+  },
+  {
+    "hash": "ea806f6616d1052ad437560d8131b077a33b37ac",
+    "date": "Sat Jan 4 17:34:54 2025 +0700",
+    "message": "chore: release v0.1.13",
+    "refs": "tag: v0.1.13",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.13"
+  },
+  {
+    "hash": "48b68408ca7132b964f411a75d39858dcbedfc07",
+    "date": "Sat Jan 4 16:53:37 2025 +0700",
+    "message": "chore: release v0.1.12",
+    "refs": "tag: v0.1.12",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.12"
+  },
+  {
+    "hash": "c8ea494018660f151df95c7144c785c36c3c9fa5",
+    "date": "Thu Dec 19 14:06:43 2024 +0700",
+    "message": "chore: release v0.1.11",
+    "refs": "tag: v0.1.11",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.11"
+  },
+  {
+    "hash": "3b395b8c20d8e4e9f27cd1a10bb9f615a9c4fbb3",
+    "date": "Thu Dec 12 07:07:40 2024 +0700",
+    "message": "chore: release v0.1.10",
+    "refs": "tag: v0.1.10",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.10"
+  },
+  {
+    "hash": "3969b5699661737a5badd897085e38139bdb809b",
+    "date": "Mon Nov 18 16:20:46 2024 +0700",
+    "message": "chore: release v0.1.9",
+    "refs": "tag: v0.1.9",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.9"
+  },
+  {
+    "hash": "8a95a169d60baad6d2e8720043812c04522ee182",
+    "date": "Mon Nov 18 12:03:21 2024 +0800",
+    "message": "feat: manually import katex styles",
+    "refs": "",
+    "author_name": "Condor Hero",
+    "author_email": "love2xinwei@gmail.com",
+    "functions": [
+      "index.md"
+    ]
+  },
+  {
+    "hash": "6e5afb0b4ef6ae4aaa9038d9f98236faece81314",
+    "date": "Sun Nov 17 22:42:48 2024 +0700",
+    "message": "chore: release v0.1.8",
+    "refs": "tag: v0.1.8",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.8"
+  },
+  {
+    "hash": "85b4053890a69d6992469da31165fe2a2cf5ebb4",
+    "date": "Sat Nov 9 22:34:33 2024 +0700",
+    "message": "chore: release v0.1.7",
+    "refs": "tag: v0.1.7",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.7"
+  },
+  {
+    "hash": "83270794b35baa20dc2ffbc9ce9615adf62b95f2",
+    "date": "Sat Nov 9 21:56:11 2024 +0700",
+    "message": "feat: flip image",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "Image",
+      "ImageView"
+    ]
+  },
+  {
+    "hash": "2794c3065eb364efc4adf1a29f3c7d7edf4cc33a",
+    "date": "Wed Nov 6 22:44:39 2024 +0700",
+    "message": "chore: release v0.1.6",
+    "refs": "tag: v0.1.6",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.6"
+  },
+  {
+    "hash": "639a1fc3794c8d116e8ed7e8f94c8a8af965a13d",
+    "date": "Wed Nov 6 18:20:24 2024 +0700",
+    "message": "chore: release v0.1.5",
+    "refs": "tag: v0.1.5",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.5"
+  },
+  {
+    "hash": "b5ca97b7ea4cc140c88149d9101f08f4736b9d66",
+    "date": "Wed Nov 6 18:19:58 2024 +0700",
+    "message": "fix: twitter bubble",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "FormEditLinkTwitter"
+    ]
+  },
+  {
+    "hash": "dfd76778760ad10a627cddaa4918dec78a998af6",
+    "date": "Wed Nov 6 18:05:16 2024 +0700",
+    "message": "chore: release v0.1.4",
+    "refs": "tag: v0.1.4",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.4"
+  },
+  {
+    "hash": "8eda263c235c8c3b2092866996810513cca86d96",
+    "date": "Wed Nov 6 17:57:26 2024 +0700",
+    "message": "feat: add extension twitter",
+    "refs": "origin/feat-twitter, feat-twitter",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md",
+      "ActionImageButton",
+      "LinkEditBlock",
+      "Twitter",
+      "FormEditLinkTwitter",
+      "NodeViewTweet",
+      "TwitterActiveButton",
+      "index",
+      "ActiveVideoButton"
+    ]
+  },
+  {
+    "hash": "ba803079e2eb26bacc1f41a25f643a2edc4e48a0",
+    "date": "Wed Nov 6 10:58:04 2024 +0100",
+    "message": "fix(button propagation): stop the submit button propagation and close the link popover when applying (close #99)",
+    "refs": "",
+    "author_name": "Angel",
+    "author_email": "hi@asiles.dev",
+    "functions": [
+      "ActionImageButton",
+      "LinkEditBlock",
+      "LinkEditPopover",
+      "ActiveVideoButton"
+    ]
+  },
+  {
+    "hash": "d1ee3e1460ba4de5b9c5ac4a0523d65860de7fe3",
+    "date": "Wed Nov 6 01:05:01 2024 +0700",
+    "message": "chore: release v0.1.3",
+    "refs": "tag: v0.1.3",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.3"
+  },
+  {
+    "hash": "93d9730ddee560337c47355591bcb7b18267e4d2",
+    "date": "Wed Nov 6 01:03:22 2024 +0700",
+    "message": "fix: parse inline image",
+    "refs": "origin/fix-parse-inline-image, fix-parse-inline-image",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "Image"
+    ]
+  },
+  {
+    "hash": "c08bc35fa7c0e7c6e1979c90434712be201d171e",
+    "date": "Sun Nov 3 22:47:46 2024 +0700",
+    "message": "chore: release v0.1.2",
+    "refs": "tag: v0.1.2",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.2"
+  },
+  {
+    "hash": "da82fe50debc6f694154f9c621ca246b90806625",
+    "date": "Sun Nov 3 15:59:27 2024 +0700",
+    "message": "chore: release v0.1.1",
+    "refs": "tag: v0.1.1",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.1"
+  },
+  {
+    "hash": "ec29cb37a8a10fcf16b9aa4bb231a733ee351ca1",
+    "date": "Fri Oct 25 09:52:49 2024 +0700",
+    "message": "docs: update changelog",
+    "refs": "feat-ai-image",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "c0346e35cef298af7b4275c6b548349abbf7bef2",
+    "date": "Fri Oct 25 09:04:55 2024 +0700",
+    "message": "chore: release v0.1.0",
+    "refs": "tag: v0.1.0",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.1.0"
+  },
+  {
+    "hash": "aa530df32f190b0fcdbb4036a57fe9a6d5269e5d",
+    "date": "Fri Oct 25 08:15:44 2024 +0700",
+    "message": "chore: release v0.0.57",
+    "refs": "tag: v0.0.57",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.57"
+  },
+  {
+    "hash": "548794f63504fe3e6fd267987fd21747e3e96bf5",
+    "date": "Fri Oct 25 08:11:32 2024 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md"
+    ]
+  },
+  {
+    "hash": "47930babbc5e7d2017bd1a94029ecfd969946911",
+    "date": "Fri Oct 25 08:04:15 2024 +0700",
+    "message": "chore: release v0.0.56",
+    "refs": "tag: v0.0.56",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.56"
+  },
+  {
+    "hash": "fcd95bf86ff6a815ca7691a2ecb0f45da3492a0f",
+    "date": "Fri Oct 25 08:00:33 2024 +0700",
+    "message": "feat: image inline, refactor video upload",
+    "refs": "origin/feat-inline-image, feat-inline-image",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md",
+      "Image",
+      "ActionImageButton",
+      "ImageCropper",
+      "ImageView",
+      "store",
+      "ImageGif",
+      "ImageGifActionButton",
+      "ImageUpload",
+      "ImageUploader",
+      "index",
+      "Mermaid",
+      "groups",
+      "Video",
+      "ActiveVideoButton",
+      "VideoUpload",
+      "VideoUploaderView"
+    ]
+  },
+  {
+    "hash": "0711dde13c6ddf55c9c058256bb9552efad6c753",
+    "date": "Wed Oct 23 14:26:22 2024 +0700",
+    "message": "chore: release v0.0.55",
+    "refs": "tag: v0.0.55",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.55"
+  },
+  {
+    "hash": "9ad4176bf6b6826ae931e48f486604a24c7ff0db",
+    "date": "Wed Oct 23 14:02:27 2024 +0700",
+    "message": "chore: release v0.0.54",
+    "refs": "tag: v0.0.54",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.54"
+  },
+  {
+    "hash": "7a87f03900163d2bfeb58a18e05ef8e048ae17b3",
+    "date": "Wed Oct 23 13:59:53 2024 +0700",
+    "message": "feat: inline katex",
+    "refs": "origin/feat-inline-katex, feat-inline-katex",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "BaseKit",
+      "Katex",
+      "KatexWrapper"
+    ]
+  },
+  {
+    "hash": "d6ea4c28e06957ba5ff7cae7dc6b60e49dd6d294",
+    "date": "Mon Oct 21 17:04:37 2024 +0700",
+    "message": "docs: update",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "d486299d2d23c1a07b9656153d9138c70540aec4",
+    "date": "Sun Oct 20 14:08:26 2024 +0700",
+    "message": "chore: release v0.0.53",
+    "refs": "tag: v0.0.53",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.53"
+  },
+  {
+    "hash": "463d88148ef982965c060ac98c95bf867981dbe4",
+    "date": "Sun Oct 20 13:45:57 2024 +0700",
+    "message": "chore: release v0.0.52",
+    "refs": "tag: v0.0.52",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.52"
+  },
+  {
+    "hash": "0ee6f3f406477ee50f256f087029d0deb0b22241",
+    "date": "Sun Oct 20 13:45:28 2024 +0700",
+    "message": "fix: codeblock",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "CodeBlockActiveButton"
+    ]
+  },
+  {
+    "hash": "016a1504861c0522123eb8484c260a642fd177ce",
+    "date": "Sun Oct 20 13:24:43 2024 +0700",
+    "message": "chore: release v0.0.51",
+    "refs": "tag: v0.0.51",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.51"
+  },
+  {
+    "hash": "1eacdd3eb9368265a42e5f2f270ec3836a0df9ed",
+    "date": "Sun Oct 20 13:14:13 2024 +0700",
+    "message": "chore: release v0.0.51",
+    "refs": "",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.51"
+  },
+  {
+    "hash": "48ed570ba95698e257b5045a95c74c6c495a84b7",
+    "date": "Sun Oct 20 12:58:25 2024 +0700",
+    "message": "feat: add extension mermaid",
+    "refs": "origin/feat-mermaid",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "index.md",
+      "Image",
+      "ImageGif",
+      "Mermaid",
+      "EditMermaidBlock",
+      "MermaidActiveButton",
+      "NodeViewMermaid",
+      "index"
+    ]
+  },
+  {
+    "hash": "5ed1ac5fd5ae3d9c68c4587af89d3a63e0cb7f6b",
+    "date": "Thu Oct 17 00:33:06 2024 +0700",
+    "message": "chore: release v0.0.50",
+    "refs": "tag: v0.0.50",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.50"
+  },
+  {
+    "hash": "96ebd68db62253e0ef1e3e5a289b614eaf2b290d",
+    "date": "Thu Oct 17 00:09:29 2024 +0700",
+    "message": "chore: release v0.0.49",
+    "refs": "tag: v0.0.49",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.49"
+  },
+  {
+    "hash": "6809a966472f73a5dbf526d510c80ae8c7aef85f",
+    "date": "Thu Oct 17 00:06:45 2024 +0700",
+    "message": "feat: add crop image upload",
+    "refs": "origin/update-extension-image, update-extension-image",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "EmojiPicker",
+      "ImageGifActionButton",
+      "ImageCropper",
+      "ImageUploader",
+      "KatexActiveButton",
+      "LinkEditPopover",
+      "CreateTablePopover",
+      "TextAlignMenuButton",
+      "TextDirectionButton"
+    ]
+  },
+  {
+    "hash": "03c8cbca20869595018acb678e46a745e4f3b18a",
+    "date": "Sat Oct 12 01:19:04 2024 +0700",
+    "message": "chore: release v0.0.48",
+    "refs": "tag: v0.0.48",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.48"
+  },
+  {
+    "hash": "f44069b073a3c2521442d216fc1468b13931f3d3",
+    "date": "Wed Oct 9 17:02:38 2024 +0700",
+    "message": "chore: release v0.0.47",
+    "refs": "tag: v0.0.47",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.47"
+  },
+  {
+    "hash": "bfe055671e5b584b8fc283ec55092d8dc0778048",
+    "date": "Wed Oct 9 16:59:34 2024 +0700",
+    "message": "feat: show limit charactor",
+    "refs": "origin/show-limit, show-limit",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "BaseKit"
+    ]
+  },
+  {
+    "hash": "5829bf32d28fe4502291646fddf5445bbcc6e91f",
+    "date": "Wed Oct 9 14:14:26 2024 +0700",
+    "message": "docs: update changelog",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "extensions.json"
+    ]
+  },
+  {
+    "hash": "0fa5b53f75dd21a9f1b5130dc3bf2e6022925715",
+    "date": "Wed Oct 9 13:55:57 2024 +0700",
+    "message": "chore: release v0.0.46",
+    "refs": "tag: v0.0.46",
+    "body": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "version": "v0.0.46"
+  },
+  {
+    "hash": "14c8f1cd46f6ee4713ec48f74d7c290e73cea053",
+    "date": "Wed Oct 9 13:54:20 2024 +0700",
+    "message": "fix: fix export word, style gifs list",
+    "refs": "",
+    "author_name": "hunghg255",
+    "author_email": "giahunghust@gmail.com",
+    "functions": [
+      "ExportWord",
+      "ImageGifActionButton"
+    ]
+  }
+]
